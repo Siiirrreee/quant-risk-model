@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# data is downloaded on first run from the Project 3/4 repos
+data/*.csv
+results/forecasts_*.csv
